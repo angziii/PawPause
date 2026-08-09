@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="docs/social-preview.gif" alt="PawPause" width="800" />
 </p>
@@ -176,8 +178,6 @@ corepack pnpm dev
 ## Build
 
 ```bash
-corepack pnpm typecheck
-corepack pnpm build
 corepack pnpm dist:mac
 corepack pnpm dist:win
 ```
